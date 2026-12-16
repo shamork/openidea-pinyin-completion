@@ -1,0 +1,17 @@
+id = "shamork.pinyin-completion"
+name = "Pinyin Completion"
+version = "0.1.0"
+description = "当前文档内用全拼或首字母补全中文标识符，离线处理。"
+authors = ["shamork"]
+homepage = "https://github.com/shamork/openidea-pinyin-completion"
+license = "MIT"
+categories = ["tools"]
+engines.openidea = "^1.23"
+wasm = "dist/plugin.wasm"
+
+[capabilities]
+required = []
+
+[[contributes.providers]]
+kinds = ["completion"]
+languages = ["*"]

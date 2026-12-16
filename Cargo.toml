@@ -1,0 +1,21 @@
+[package]
+name = "pinyin-completion"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT"
+repository = "https://github.com/shamork/openidea-pinyin-completion"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+openidea-plugin = { git = "https://github.com/l0ng-ai/openidea.git", tag = "v0.1.60" }
+pinyin = { version = "0.11", default-features = false, features = ["plain"] }
+unicode-ident = "1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+panic = "abort"
